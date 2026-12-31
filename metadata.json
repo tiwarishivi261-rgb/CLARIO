@@ -1,0 +1,6 @@
+{
+  "name": "CLARIO",
+  "description": "Clarity before commitment. Convert vague client project requests into verified, evidence-backed project briefs with ambiguity detection and response reconciliation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
