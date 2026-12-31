@@ -75,6 +75,9 @@ https://clario-3162-872527317401.asia-southeast1.run.app
 - Multiple project and client workspaces.
 - Exportable professional project documentation.
 - Improved collaboration workflows.
+- ## 📸 Application Preview
+
+![CLARIO Dashboard](clario-dashboard.png)
 
 ## 🌟 Our Vision
 
